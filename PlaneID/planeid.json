@@ -1,0 +1,30 @@
+{
+    "name": "Greencidental PlaneID",
+    "short_name": "PlaneID",
+    "description": "Visual Guide for identifying Greencidental aircrafts",
+    "display": "standalone",
+    "screenshots": [    
+        {
+             "src": "images/sc1.png",
+             "sizes": "500x500",
+             "type": "images/png",
+             "form_factor": "narrow",
+             "label": "PlaneID"
+         },
+         {
+            "src": "images/sc2.png",
+            "sizes": "1800x1000",
+            "type": "images/png",
+            "form_factor": "wide",
+            "label": "PlaneID"
+        }
+     ],
+    "icons": [
+        {
+        "src": "/icons/logo.png",
+        "sizes": "144x144",
+        "purpose": "any"
+        } 
+    ]
+  }
+  

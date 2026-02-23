@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Scavenger</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="icons/logo.png" />
+    <link rel="shortcut icon" href="icons/logo.png" />
+    <link rel="manifest" href="scavenger.json" crossorigin="use-credentials">
+  </head>
+  <body>
+    <h1>Scavenger</h1>
+    <form>
+      <fieldset>
+        <legend>Add new canister encountered</legend>
+        <p>
+          <label for="serial-number">Serial Number</label>
+          <input type="text" id="serial-number" required />
+          <button type="submit">Add</button>
+        </p>
+      </fieldset>
+    </form>
+    <section id="past-encounters">
+        <!-- data go here -->
+    </section>
+    <script src="app.js"></script>
+    <p id="notificationStatus"></p> 
+   <button id="notificationButton" hidden="true">Click here to allow notifications</button>
+
+    <script src="notification.js"></script>
+  </body>
+</html>

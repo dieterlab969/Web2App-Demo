@@ -1,0 +1,42 @@
+body {
+    margin: 2rem;
+    background-color: rgb(33, 97, 82);
+    background-image: url(images/bkground.jpg);
+    background-position: top;
+    background-repeat: repeat-x;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    font-size: medium;
+    font-weight: normal;
+}
+
+ul,
+fieldset,
+legend {
+    border: 2.5px solid black;
+    background-color: #bae8fd;
+}
+ul {
+    padding: 0;
+    font-family: monospace;
+}
+li,
+legend {
+    list-style-type: none;
+    padding: 0.2em 0.5em;
+    background-color: greenyellow;
+}
+li:nth-of-type(even) {
+    background-color: lightblue;
+}
+li:nth-of-type(odd) {
+    background-color: lightcyan;
+}
+  

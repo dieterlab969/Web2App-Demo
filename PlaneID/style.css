@@ -1,0 +1,40 @@
+body {
+    margin: 2rem;
+    background-color: rgb(203, 228, 250);
+    background-image: url(images/bkground.jpg);
+    background-position: top;
+    background-repeat: repeat-x;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+h2 {
+    color: red;
+    font-size: medium;
+    font-weight: bold;
+}
+
+fieldset,
+legend {
+    border: 2.5px solid black;
+}
+
+legend {
+    padding: 0.2em 0.5em;
+    background-color: greenyellow;
+}
+
+.flex-cell {
+    margin: 1.3rem;
+    max-width: 25%;
+}
+
+.flex-container {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}

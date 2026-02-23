@@ -1,0 +1,43 @@
+{
+    "id": "/",
+    "name": "Greencidental Scavenger",
+    "short_name": "Scavenger",
+    "description": "Track encountered canisters. Enter the serial number, share with team members.",
+    "start_url": "/",
+    "display": "standalone",
+    "screenshots": [    
+        {
+             "src": "images/sc1.png",
+             "sizes": "500x500",
+             "type": "images/png",
+             "form_factor": "narrow",
+             "label": "Scavenger"
+         },
+         {
+            "src": "images/sc2.png",
+            "sizes": "1800x1000",
+            "type": "images/png",
+            "form_factor": "wide",
+            "label": "Scavenger"
+        }
+     ],
+    "icons": [
+        {
+            "src": "/icons/logo.png",
+            "sizes": "144x144",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/pwa-192x192.png",
+            "sizes": "192x192",
+            "type": "images/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/pwa-512x512.png",
+            "sizes": "512x512",
+            "type": "images/png",
+            "purpose": "any"
+        }
+    ]
+  }
